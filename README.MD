@@ -60,6 +60,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Runtastic](https://www.runtastic.com/) - Running, cycling, and fitness GPS tracker (iOS & Android).
 - [Strava](https://www.strava.com/) - Athletic activity tracking and social network.
 - [Gym Hero](https://gymhero.me/) - Track workouts, strength training and other fitness exercise (iOS, Web)
+- [Gymfuse](https://gymfuse.app) - Desktop app for macOS/Windows that connects gym equipment via Bluetooth/ANT+ and auto-syncs workouts to Strava, Garmin Connect, Zwift, and Apple Health.
 - [OpenTracks](https://opentracksapp.com/) - Privacy-respecting offline-capable fitness activity tracker (Android).
 - [Smart Runner](https://runnerapp.pro/) - Privacy-respecting on-device running and marathon training coach with adaptive plans (iOS & Apple Watch).
 
